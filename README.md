@@ -1,5 +1,11 @@
 ## Ohjelmisto 2 - Ohjelmointitehtävät
 
+# Assignment 1
+
+https://users.metropolia.fi/~hasinamo/index.html
+
+https://users.metropolia.fi/~hasinamo/screenshots.html
+
 ## JS-moduulit 1 ja 2
 
 https://users.metropolia.fi/~hasinamo/JS-moduuli-1ja2/
